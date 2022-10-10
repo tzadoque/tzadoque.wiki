@@ -1,4 +1,4 @@
-# Olá, este é um pequeno resumo dos projetos que já fiz ou participei.
+Olá, este é um pequeno resumo dos projetos que já fiz ou participei.
 
 ## VeganLife
 
